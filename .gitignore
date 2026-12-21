@@ -1,0 +1,14 @@
+# ARA 2808 Time Chronicler · Empires — local-first artefacts
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+coverage/
+dist/
+.cache/
+# Personal timelines, synchronisms and exported chronologies stay local
+*.local.json
+timelines/
+exports/
